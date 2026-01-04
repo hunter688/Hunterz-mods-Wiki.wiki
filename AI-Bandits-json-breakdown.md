@@ -76,7 +76,7 @@ This block is for your snipers, different style of NPCs who are using triggers t
 
 ### `"positions":`
 **Array**   
-This is an array that defines the positions snipers will spawn on, you can use either one fixed possition for the sniper to spawn at all times. You can also use multiple coordinates to spawn the sniper randomly on any of these coordinates.
+This is an array that defines the positions snipers will spawn on, you can use either one fixed possition for the sniper to spawn at all times or you can use multiple coordinates to spawn the sniper randomly on any of these coordinates.
 
 ### `"fixedpos":`
 **Switch**  
