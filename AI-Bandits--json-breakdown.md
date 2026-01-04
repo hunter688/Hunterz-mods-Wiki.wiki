@@ -35,6 +35,10 @@ example:
 
 `"name": "Balota",`
 
+### `"faction":`
+**String**   
+Tells the game which faction is the group part of. Values Bandits or Guards.
+
 ### `"waypoints":`   
 **Array**   
 This part is an array of coordinates that determine the NPC group planed route from point A to point B.   
@@ -57,8 +61,8 @@ This part is for defining weapons and weapon sets. You can use predefined preset
 Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are
 
 ### `"dog":`
-**Switch**   
-Enabling and disabling the feature of a dog in the patrol. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable.
+**Integer**   
+Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable.
 
 ### `"npcproperties":`
 This block contains Bandits AI properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
@@ -66,3 +70,5 @@ This block contains Bandits AI properties such ass clothing slots (head, mask, b
 ### `"PredefinedWeapons":`
 **Array**   
 This part is for building weapon presets, it contains weapons class names as well as classname weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix
+
+***
