@@ -2,7 +2,7 @@
 **ARRAY** - array is an ordered list of values, it can be easily recognized by being enclosed in square brackets []. 
 Elements inside array are separated by commas. Content of the array can hold mixed data types like strings, numbers, objects, or other arrays.
 
-**INTEGER** - Numeric data type for example `"accuracy": 75.0,`
+**INTEGER** - Numeric data type, for example `"accuracy": 75.0,`
 
 **STRING** - Simple text representing structured data, for example `"name": "Petrovka_West",`
 
@@ -12,9 +12,17 @@ Elements inside array are separated by commas. Content of the array can hold mix
 ***
 
 
-### **`"version":`**
+### `"version":`
 **Integer**   
 This line represents the current version of the mod, **never change this on your own**
+
+### `"showtriggers":`
+**Switch**   
+Switch to turn the visibility of sniper triggers on or off
+
+### `"crashsites":`
+**Switch**   
+Switch to turn the NPCs by helicrash sites on or off
 
 ### `"GroupLocations":`
 **Array**   
