@@ -1,0 +1,1 @@
+[AI BANDITS](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/BANDITS-AI-DAYZ-MOD)
