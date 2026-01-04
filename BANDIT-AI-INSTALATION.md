@@ -2,7 +2,7 @@
 This guide will explain how to install BanditsAI on your server using server panel provided by your host. 
 In this guide we assume that you have already installed required mods to run DayZ server such as CommunityFramework (CF) and any type of admin tools.
 
-Log into your administration and click on the Workshop button to open Workshop for DayZ game.
+Log into your administration and click on the Workshop button to open STEAM Workshop for DayZ game.
 Type AI Bandits in the search field and press enter to show search results
 Find AI Bandits mod made by HunterZ and press the install button
 
