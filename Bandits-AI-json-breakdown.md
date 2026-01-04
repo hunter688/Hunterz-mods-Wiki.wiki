@@ -6,7 +6,7 @@ Elements inside array are separated by commas. Content of the array can hold mix
 
 **STRING** - Simple text representing structured data, for example `"name": "Petrovka_West",`
 
-**SWITCH** - Simple numeric switch to turn features on or off 1=true (on), 0=false (off), example `"crashsites": 1,` 
+**SWITCH** - Simple numeric switch to turn features on or off, 1=true (on), 0=false (off), example `"crashsites": 1,` 
  
 
 ***
