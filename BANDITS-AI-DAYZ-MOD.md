@@ -1,0 +1,16 @@
+![BanditsAI_wiki](https://github.com/user-attachments/assets/63e560c5-7fc9-481c-8f9c-7e89aceca121)
+
+## WHAT THIS MOD DOES
+This mod adds AI NPCs which are based on Infected simulation rather than player simulation used by other AI mods. 
+It is completely different than any other AI mod. The **biggest benefit of infected simulation is very low server resources consumption** compared to player based AI.
+So this mod is aiming at server owners who want simple leightweight and fun AI mod without various dependencies.
+
+Using Infected simulation however has its drawbacks and limitations. 
+On the other hand you can save a lot of server resources by bypassing 
+redundant features present in player simulation, that not everyone finds appealing or usefull.
+
+***
+### Important note:
+Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
+
+ **This mod, due to its complexity, is NOT for new server owners who never ran a DayZ server before**
