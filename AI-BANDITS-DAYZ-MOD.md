@@ -12,6 +12,6 @@ redundant features present in player simulation, that not everyone finds appeali
 **IMPORTANT NOTE:**
 Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
 
- **This mod, due to its complexity, is NOT recomMended for new server owners who never ran a DayZ server before**
+ **This mod, due to its complexity, is NOT recommended for new server owners who never ran a DayZ server before**
 
 ***
