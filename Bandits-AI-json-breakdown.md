@@ -6,7 +6,7 @@ Elements inside array are separated by commas. Content of the array can hold mix
 
 **STRING** - Simple text representing structured data, for example `"name": "Petrovka_West",`
 
-**SWITCH** - Simple numeric switch to turn features on or off, 1=true (on), 0=false (off), example `"crashsites": 1,` 
+**SWITCH/BOOLEAN** - Simple numeric switch to turn features on or off, 1=true (on), 0=false (off), example `"crashsites": 1,` 
  
 
 ***
@@ -50,5 +50,19 @@ Lets take model named Irena. By adding the **BanditAI_** prefix you will tell th
 
 ### `"weaponpool":`
 **Array**   
-This part is for defining weaponpool
+This part is for defining weapons and weapon sets. You can use predefined presets, single weapon or multiple weapons
 
+### `"accuracy":`
+**Integer**   
+Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are
+
+### `"dog":`
+**Switch**   
+Enabling and disabling the feature of a dog in the patrol. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable.
+
+### `"npcproperties":`
+This block contains Bandits AI properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
+
+### `"PredefinedWeapons":`
+**Array**   
+This part is for building weapon presets, it contains weapons class names as well as classname weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix
