@@ -1,0 +1,26 @@
+### **`"version":`**
+This line represents the current version of the mod, **never change this on your own**
+
+### `"GroupLocations":`
+An array of patrols you have created, this block contains every single group of NPCs with all its properties like coordinates, names, clothes and so on
+
+### `"name":`
+The name of the group, this name has 2 functions. First is just informative for you to know where the NPC group actually is. The other purpose is to spawn this NPC group using triggers with SpawnerBubaku mod. But about that we talk later.
+example:   
+
+`"name": "Balota",`
+
+### `"waypoints":`
+This part is an array of coordinates that determine the NPC group planed route from point A to point B.   
+You can learn how to get these coordinated for routes in [this video](https://www.youtube.com/watch?v=DEYRPOQfRU4)
+
+### `"npcclasses":`
+This is a array for the NPC class names. In DayZ, each survivor has its own name, the list of these names can be found [here](https://dayz.fandom.com/wiki/Survivors#Available_Survivor_Models).  
+Bandit AI NPC class names consist of 2 parts, first is prefix telling the game that the NPC is from Bandit AI mod, the prefix is "BanditAI_". The second part is the actual name of the survivor model you can find in the link above.  
+Lets take model named Irena. By adding the BanditAI_ prefix you will tell the game that you want a Bandits AI npc with Irenas face, the final NPC class will be **BanditAI_Irena**
+
+`"npcclasses": ["BanditAI_Irena"],`
+
+### `"weaponpool":`
+This part is for defining weaponpool
+
