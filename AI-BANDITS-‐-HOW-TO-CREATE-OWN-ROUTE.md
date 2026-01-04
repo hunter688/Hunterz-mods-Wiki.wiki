@@ -18,6 +18,8 @@ With the json file opened find the array with the coordinates for the route of t
 * Now back to the json and paste your first coordinates as a start of the route.
 * This way you can port across the entire route and get every coordinate you need by pressing "P" and paste in into your json. It is a bit slow, but gets the job done.
 
+***
+
 **- DAYZ EDITOR (FASTER)**   
 This method assumes that you are familiar with DayZ Editor and how to work with it. If you are not, read the guide and watch some videos, its not a rocket science. So for starters fire up your launcher and uncheck every mod except CF, the map you want to get the coordinates on and DayZ Editor. Unfortunately this HAS TO BE DONE in default DayZ launcher, not DZSA Launcher. Press "Play" and pick your desired map.
 
