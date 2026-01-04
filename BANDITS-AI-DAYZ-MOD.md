@@ -30,3 +30,6 @@ Find AI Bandits mod made by HunterZ and press the install button
 This files location will vary depending on your server hosting provider. 
 The most common locations are in a folder called either config, instance or profile in the root of your server.
 In this folder you will find a subfolder named "AI_Bandits" and inside this a default configuration file **DynamicAIB.json** for patrols and guards, **StaticAIB.json** for static NPC and few additional example configs for various maps like Livonia, Chernarus, Chiemsee and so on 
+
+### BANDITS AI CONFIGURATION
+* [JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/Bandits-AI-json-breakdown)
