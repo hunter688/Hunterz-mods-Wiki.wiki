@@ -1,3 +1,3 @@
-* AI BANDITS   
+* **AI BANDITS   **
 [AI BANDITS](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/BANDITS-AI-DAYZ-MOD)   
 [AI BANDITS JSON](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/Bandits-AI-json-breakdown)
