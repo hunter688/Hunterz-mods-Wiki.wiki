@@ -4,7 +4,7 @@ In this guide we assume that you have already installed required mods to run Day
 
 Log into your administration and click on the Workshop button to open STEAM Workshop for DayZ game.
 Type AI Bandits in the search field and press enter to show search results   
-Now find AI Bandits mod made by HunterZ and press the install button
+Now find AI Bandits mod made by HunterZ and press the install button and wait for the installation to finish
 
 ![admin_inst](https://github.com/user-attachments/assets/5998ffac-058a-414e-9737-5cbe3604f488)
 
@@ -12,3 +12,5 @@ Now find AI Bandits mod made by HunterZ and press the install button
 This files location will vary depending on your server hosting provider. 
 The most common locations are in a folder called either config, instance or profile in the root of your server.
 In this folder you will find a subfolder named "AI_Bandits" and inside this a default configuration file **DynamicAIB.json** for patrols and guards, **StaticAIB.json** for static NPC and few additional example configs for various maps like Livonia, Chernarus, Chiemsee and so on 
+
+Now stop the server again and go to @AI Bandit/Doc folder and copy the config for your map to AI_Bandits sufolder in your config, profile or instance folder and tweak it to your liking.
