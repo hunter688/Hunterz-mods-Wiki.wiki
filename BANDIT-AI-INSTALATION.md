@@ -4,7 +4,7 @@ In this guide we assume that you have already installed required mods to run Day
 
 Log into your administration and click on the Workshop button to open STEAM Workshop for DayZ game.
 Type AI Bandits in the search field and press enter to show search results
-Find AI Bandits mod made by HunterZ and press the install button
+Now find AI Bandits mod made by HunterZ and press the install button
 
 ![admin_inst](https://github.com/user-attachments/assets/5998ffac-058a-414e-9737-5cbe3604f488)
 
