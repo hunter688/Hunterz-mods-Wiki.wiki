@@ -2,3 +2,4 @@
  
 [AI BANDITS INSTALATION](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-MOD-INSTALATION)   
 [AI BANDITS JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-Bandits-json-breakdown)
+[AI BANDITS AND SPAWNER BUBAKU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-and-SpawnerBubaku)
