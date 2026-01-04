@@ -9,8 +9,11 @@ Using Infected simulation however has its drawbacks and limitations.
 On the other hand you can save a lot of server resources by bypassing 
 redundant features present in player simulation, that not everyone finds appealing or usefull.
 
-***
-### Important note:
+**IMPORTANT NOTE:**
 Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
 
- **This mod, due to its complexity, is NOT for new server owners who never ran a DayZ server before**
+ **This mod, due to its complexity, is NOT recomended for new server owners who never ran a DayZ server before**
+
+***
+
+## BANDITS AI INSTALATION
