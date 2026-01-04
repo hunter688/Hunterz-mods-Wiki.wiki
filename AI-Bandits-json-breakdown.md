@@ -70,6 +70,21 @@ Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd a
 ### `"npcproperties":`
 This block contains AI Bandits properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
 
+### `"SniperLocations":`
+**Array**   
+This block is for your snipers, different style of NPCs who are using triggers to focus on a certain location to shoot upon whatever enters the trigger area. This block's structure is exactly the same as for patrols, except for 3 additional values. These are niper specific additional data.
+
+### `"positions":`
+**Array**   
+This is an array that defines the positions snipers will spawn on, you can use either one fixed possition for the sniper to spawn at all times. You can also use multiple coordinates to spawn the sniper randomly on any of these coordinates.
+
+### `"fixedpos":`
+**Switch**  
+Should the sniper NPC try to be in the place at all times without moving? This is experimental feature and may or may not work, values are 1=true (yes), 0=false (no)
+
+### `"triggerpos":`
+Coordinates for the sniper trigger, its size is fixed, but possition can be altered. You can enable vizual representation of the triggers by setting `"showtriggers":` value to 1
+
 ### `"PredefinedWeapons":`
 **Array**   
 This part is for building weapon presets, it contains weapons class names as well as classname weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix
