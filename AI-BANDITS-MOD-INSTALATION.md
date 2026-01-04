@@ -1,5 +1,5 @@
-## BANDITS AI INSTALATION
-This guide will explain how to install BanditsAI on your server using server panel provided by your host. 
+## AI BANDITS INSTALATION
+This guide will explain how to install AI Bandits on your server using server panel provided by your host. 
 In this guide we assume that you have already installed required mods to run DayZ server such as CommunityFramework (CF) and any type of admin tools.
 
 Log into your administration and click on the Workshop button to open STEAM Workshop for DayZ game.
@@ -13,4 +13,4 @@ This files location will vary depending on your server hosting provider.
 The most common locations are in a folder called either config, instance or profile in the root of your server.
 In this folder you will find a subfolder named "AI_Bandits" and inside this a default configuration file **DynamicAIB.json** for patrols and guards, **StaticAIB.json** for static NPC and few additional example configs for various maps like Livonia, Chernarus, Chiemsee and so on 
 
-**Now stop the server again** and go to @AI Bandit/Doc folder and copy the json file for your map to AI_Bandits subfolder in your config, profile or instance folder and tweak it to your liking. After you are done tweaking the file, rename it to **DynamicAIB.json**
+**Now stop the server again** and go to @AI BanditS/Doc folder and copy the json file for your map to AI_Bandits subfolder in your config, profile or instance folder and tweak it to your liking. After you are done tweaking the file, rename it to **DynamicAIB.json**
