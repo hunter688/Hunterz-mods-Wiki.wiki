@@ -1,3 +1,5 @@
+![qustionmarkjson](https://github.com/user-attachments/assets/1e19101e-6625-4520-8c9f-150d87b5aabb)
+
 ### TERM EXPLANATION
 **ARRAY** - array is an ordered list of values, it can be easily recognized by being enclosed in square brackets []. 
 Elements inside array are separated by commas. Content of the array can hold mixed data types like strings, numbers, objects, or other arrays.
@@ -14,7 +16,8 @@ Elements inside array are separated by commas. Content of the array can hold mix
 
 ### `"version":`
 **Integer**   
-This line represents the current version of the mod, **never change this on your own**
+This line represents
+ the current version of the mod, **never change this on your own**
 
 ### `"showtriggers":`
 **Switch**   
@@ -65,7 +68,7 @@ Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, th
 Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable.
 
 ### `"npcproperties":`
-This block contains Bandits AI properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
+This block contains AI Bandits properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
 
 ### `"PredefinedWeapons":`
 **Array**   
