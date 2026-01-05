@@ -1,3 +1,16 @@
 ![bubaku](https://github.com/user-attachments/assets/5412e871-57ab-4125-8667-d6436d8243de)
 
-# SOON
+**SpawnerBubaku is server side mod** that allows spawning various entities by using **trigger mechanism** in places, where they cannot be spawned using Bohemia Interactive default spawning mechanism. Such locations can be for example underground bunkers or any other underground areas, locations above the ground such as oil rigs, custom locations made in DayZ Editor and so on.
+A trigger is basically an area which when crossed will perform an action ... spawn something somewhere in this case. It can be a box, it can be cylinder, it can be just line or a simple point. AI Bandits can use this mod to populate all of your weird areas.
+The process is very similar to AI route setup, but you get coordinate for the trigger and a coordinate for spawnpoint, the json file is very intuitive and easy to understand. The most important part for the AI Bandits is this one:
+
+### `"name":`
+It is a string with the name of the trigger, it can be informative BUT **if this name matches with a group name from the AI Bandits confing, it allows to trigger spawn that group with SpawnerBubaku**  
+In this case SpawnerBubaku takes over the spawning of the AI, but retains all the values specified in the original AI Bandits config, that includes NPC names, gear, weapons, loot and even dog.   
+For smoother experience you should set up the possition of the group you want to spawn with SpawnerBubaku in AI Bandits config so, that said group will NOT spawn on the map initially, you can achieve it by setting something like this in DynamicAIB.json.  
+
+**`"name": "TestName",`**   
+**`"faction": "Guards",`**   
+**`"waypoints": ["50000 50000 50000"],`**   
+
+These very **high coordinates** make sure that this group initially **spawns OUTSIDE of the map** and is **ready for being called by SpawnerBubaku trigger** to spawn elsewhere
