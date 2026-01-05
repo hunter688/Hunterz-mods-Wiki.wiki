@@ -40,7 +40,8 @@ example:
 
 ### `"faction":`
 **String**   
-Tells the game which faction is the group part of. Values Bandits or Guards.
+Tells the game which faction is the group part of. Values **Bandits** or **Guards**. There is difference betweek Guards and Bandits.  
+**Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies** and are attacked by zombies
 
 ### `"waypoints":`   
 **Array**   
@@ -56,15 +57,25 @@ Lets take model named Irena. By adding the **BanditAI_** prefix you will tell th
 
 ### `"weaponpool":`
 **Array**   
-This part is for defining weapons and weapon sets. You can use predefined presets, single weapon or multiple weapons
+This part is for defining weapons and weapon sets. You can use predefined presets, single weapon or multiple weapons and even mixed, Example:     
+
+**Single weapon**  
+`"weaponpool": ["Hatchet","SplittingAxe","CombatKnife"],`   
+**preset**  
+`"weaponpool": ["Predefined_AKM"],`  
+**or mixed**  
+`"weaponpool": ["Predefined_AKM","CombatKnife","Hatchet"],`  
+
+**If you use the first method** without "predefined_" prefix, all **weapons will be WITHOUT attachments**, this is a good way to use melee weapons like baseball bats, axes, knifes and so on. Weapons are picked RANDONLY, if you want something to have higher chance to be drawn you have to repeat it several times like this:   
+`"weaponpool": ["Hatchet","Hatchet","Hatchet","Hatchet","CombatKnife"],` with this Hatchet has a chance of 1:4 that it will be used instead of combat knife, the more times you repeat this, the higher the chance. If you want a **100% chance**, use only **one specific item**.
 
 ### `"accuracy":`
 **Integer**   
-Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are
+Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are. AI Bandits cannot "use" things per-se, so whether there is an optics or flashlight on the weapon doesnt matter, it has no impact on the accuracy. Shooting is build upon technology called raycast which assures that AI will shoot only what it actually sees. Imagine it like sun rays but for eyes, if there is nothing, the rays go throught, if there is something in the way the rays cant go through and it casts a shadow. Raycast works same way
 
 ### `"dog":`
 **Integer**   
-Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable.
+Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to enable, 0 to disable. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**.
 
 ### `"npcproperties":`
 This block contains AI Bandits properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
