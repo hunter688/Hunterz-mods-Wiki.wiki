@@ -1,4 +1,4 @@
-> 1. **`DD_dogtype01`** - German Shepherd **(Raider)**
+> 1. **`DD_dogtype01`** - German Shepherd **(Raider)** 
 > 1. **`DD_dogtype02`** - German Shepherd **(Ozzy)**
 > 1. **`DD_dogtype03`** - Siberian Husky
 > 1. **`DD_dogtype04`** - Czechoslovakian Wolfdog
