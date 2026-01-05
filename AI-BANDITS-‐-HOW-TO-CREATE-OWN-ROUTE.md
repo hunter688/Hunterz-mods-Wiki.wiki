@@ -8,7 +8,7 @@ This guide will tell you, how you can create your own routes for AI patrols, thi
 **- VPP ADMIN TOOLS (SLOWER)**  
 All what you need for this method to work is your server and Admin Tools, it can be any kind of admin tools that lets you port around the map, for this purpose however, lets pick the most used ones called **VPPAdminTools by DaOne**.  
 I will assume that you are familiar with using Admin Tools. Sign in and in the menu on the right side pick "**Teleport Tools**" and port to a location you want your AI to spawn in.   
-* First **port to the starting point of your route**  
+* First thing first, **port to the starting point of your route**  
 * Now you can **ALT+TAB back to Windows** desktop and **open the AI Bandits json named DynamicAIB.json**. Open this file in a Notepad++, VisualStudio or any other Markup editor.
 * Copy entire first group, and paste it right behind it, then name it `"name": "Test",`   
 * In this newly created group called test find `"waypoints":` and delete everything within [] brackets but the first line.
@@ -27,6 +27,8 @@ This method assumes that you are familiar with DayZ Editor and how to work with 
 This order is as follows **Green -> Blue -> Red -> Yellow.** It is very important to remember this order.
 * Now simply drag and drop the barrels in that order and create the route you want. When you have your route finished, simply export the file as a .map format.
 * Open the corensponding .map file in Notepad++ or VisualStudio and you will see bunch of barrels with coordinates. Now is the time to remember the barrel order, **Green -> Blue -> Red -> Yellow** and simply copy/paste all the coordinates in this order into your json. You are done, gratz.
+
+### DO NOT FORGET THAT VALUES IN AN ARRAY ARE SEPARATED WITH COMMA ( , ) I CANNOT STRESS THIS ENOUGH! DO NOT FORGET TO ADD COMMA AFTER EACH SET OF COORDINATES! ONLY THE VERY LAST SET OF COORDINATES IS WITHOUT THE COMMA!      
 
 ![editor_start](https://github.com/user-attachments/assets/ab319cd3-1cf5-4b61-907d-da0e5fa60c96)
 ![editor_map](https://github.com/user-attachments/assets/a273db4c-0aac-491e-a4aa-dfbcc5306b08)
