@@ -21,7 +21,7 @@ This line represents
 
 ### `"showtriggers":`
 **Switch**   
-Debug function for admins only, its a switch to turn the visibility of sniper triggers on or off
+Debug function for admins only, its a switch to turn the visibility of sniper triggers on or off. Always set this to 0 after you are done debuging
 
 ### `"crashsites":`
 **Switch**   
