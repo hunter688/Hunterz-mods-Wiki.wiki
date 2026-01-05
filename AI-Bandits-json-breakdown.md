@@ -100,3 +100,5 @@ Coordinates for the sniper trigger, its size is fixed, but possition can be alte
 This part is for building weapon presets, it contains weapons class names as well as classname weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix
 
 ***
+
+## !!! ALWAYS USE [VALIDATOR](https://jsonlint.com/) AFTER YOU TWEAK JSON FILES !!!
