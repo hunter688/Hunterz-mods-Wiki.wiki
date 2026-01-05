@@ -40,7 +40,7 @@ example:
 
 ### `"faction":`
 **String**   
-Tells the game which faction is the group part of. Values **Bandits** or **Guards**. There is difference betweek Guards and Bandits.  
+Tells the game which faction is the group part of. Values **Bandits** or **Guards**. There is difference between Guards and Bandits.  
 **Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies** and are attacked by zombies
 
 ### `"waypoints":`   
