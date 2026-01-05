@@ -21,7 +21,7 @@ With the json file opened find the array with the coordinates for the route of t
 ***
 
 **- DAYZ EDITOR (FASTER)**   
-This method assumes that you are familiar with DayZ Editor and how to work with it. If you are not, read the guide and watch some videos, its not a rocket science. So for starters fire up your launcher and uncheck every mod except CF, the map you want to get the coordinates on and DayZ Editor. Unfortunately this HAS TO BE DONE in default DayZ launcher, not DZSA Launcher. Press "Play" and pick your desired map.
+This method assumes that you are familiar with DayZ Editor and how to work with it. If you are not, read the guide and watch some videos, its not a rocket science. So for starters fire up your launcher and uncheck every mod except CF and Dab's Framework, the map you want to get the coordinates on and DayZ Editor. Unfortunately this HAS TO BE DONE in default DayZ launcher, not DZSA Launcher. Press "Play" and pick your desired map.
 
 * In Editor open map by pressing "M" and get to the place you want the coordinates from using middle mouse button
 * Open the assets browser on the left side and find barrels or anything that has more color variants. I am using barrels myslef so in this explanation i will talk about barrels.
