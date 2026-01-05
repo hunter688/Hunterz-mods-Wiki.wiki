@@ -13,4 +13,4 @@ This files location will vary depending on your server hosting provider.
 The most common locations are in a folder called either config, instance or profile in the root of your server.
 In this folder you will find a subfolder named "AI_Bandits" and inside this a default configuration file **DynamicAIB.json** for patrols and guards, **StaticAIB.json** for static NPC 
 
-**Now stop the server again** and go to @AI BanditS/Doc folder, YOU CAN FIND few additional example configs for various maps like Livonia, Chernarus, Chiemsee and so on, feel free to copy the json file for your map to AI_Bandits subfolder in your config, profile or instance folder and tweak it to your liking. After you are done tweaking the file, rename it to **DynamicAIB.json**
+**Now stop the server again** and go to @AI BanditS/Doc folder where you can find a few additional example configs for various maps like Livonia, Chernarus, Chiemsee and so on, feel free to copy the json file for your map to AI_Bandits subfolder in your config, profile or instance folder and tweak it to your liking. After you are done tweaking the file, rename it to **DynamicAIB.json**
