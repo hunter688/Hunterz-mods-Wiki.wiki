@@ -15,3 +15,5 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
  **This mod, due to its complexity, is NOT recommended for new server owners who never ran a DayZ server before**
 
 ***
+
+### ON THE RIGHT SIDE YOU CAN SEE A MENU THAT HELPS YOU NAVIGATE THE CONTENTS. IT IS NOT YET FINISHED BUT THE MOST IMPORTANT INFO IS ALREADY THERE
