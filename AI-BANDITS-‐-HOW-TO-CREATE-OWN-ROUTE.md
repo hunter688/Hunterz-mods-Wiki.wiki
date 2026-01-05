@@ -30,5 +30,10 @@ This order is as follows **Green -> Blue -> Red -> Yellow.** It is very importan
 * Now simply drag and drop the barrels in that order and create the route you want. When you have your route finished, simply export the file as a .map format.
 * Open the corensponding .map file in Notepad++ or VisualStudio and you will see bunch of barrels with coordinates. Now is the time to remember the barrel order, **Green -> Blue -> Red -> Yellow** and simply copy/paste all the coordinates in this order into your json. You are done, gratz.
 
-![editor_route](https://github.com/user-attachments/assets/54cc8f66-79a8-47e4-95ca-69200c038d79)
-
+![editor_start](https://github.com/user-attachments/assets/ab319cd3-1cf5-4b61-907d-da0e5fa60c96)
+![editor_map](https://github.com/user-attachments/assets/a273db4c-0aac-491e-a4aa-dfbcc5306b08)
+![editor_barrel](https://github.com/user-attachments/assets/1d8087bf-461a-450f-84be-3f9851dc37d6)
+![editor_placement](https://github.com/user-attachments/assets/5ad7bc85-9951-421b-a442-60435aa94b95)
+![editor_export](https://github.com/user-attachments/assets/932f09af-99e0-4bb4-b5f4-0c1898b70610)
+![json1](https://github.com/user-attachments/assets/362eba79-f5d4-45b0-8ca6-232fcbf1d96d)
+![finished](https://github.com/user-attachments/assets/95a0f9c4-af38-446f-a4e3-8579576a90ce)
