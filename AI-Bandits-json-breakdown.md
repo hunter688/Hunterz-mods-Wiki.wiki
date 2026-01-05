@@ -78,7 +78,7 @@ Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, th
 Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to 30 for dog type or 0 to disable dog completely. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**.
 
 ### `"npcproperties":`
-This block contains AI Bandits properties such ass clothing slots (head, mask, body, vest and so on) as well as loot definition
+This block contains AI Bandits properties such as clothing slots (head, mask, body, vest and so on) as well as loot definition
 
 ### `"SniperLocations":`
 **Array**   
