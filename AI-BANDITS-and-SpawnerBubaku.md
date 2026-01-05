@@ -5,7 +5,7 @@ A trigger is basically an area which when crossed will perform an action ... spa
 The process is very similar to AI route setup, but you get coordinate for the trigger and a coordinate for spawnpoint, the json file is very intuitive and easy to understand. The most important part for the AI Bandits is this one:
 
 ### `"name":`
-It is a string with the name of the trigger, it can be informative BUT **if this name matches with a group name from the AI Bandits confing, it allows to trigger spawn that group with SpawnerBubaku**  
+It is a string with the name of the trigger, it can be informative BUT **if this name matches with a group name from the AI Bandits config, it allows to trigger spawn that group with SpawnerBubaku**  
 In this case SpawnerBubaku takes over the spawning of the AI, but retains all the values specified in the original AI Bandits config, that includes NPC names, gear, weapons, loot and even dog.   
 For smoother experience you should set up the possition of the group you want to spawn with SpawnerBubaku in AI Bandits config so, that said group will NOT spawn on the map initially, you can achieve it by setting something like this in DynamicAIB.json.  
 
