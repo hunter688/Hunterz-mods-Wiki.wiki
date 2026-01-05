@@ -10,8 +10,6 @@ All what you need for this method to work is your server and Admin Tools, it can
 I will assume that you are familiar with using Admin Tools. Sign in and in the menu on the right side pick "**Teleport Tools**" and port to a location you want your AI to spawn in.   
 * First **port to the starting point of your route**  
 * Now you can **ALT+TAB back to Windows** desktop and **open the AI Bandits json named DynamicAIB.json**. Open this file in a Notepad++, VisualStudio or any other Markup editor.
-With the json file opened find the array with the coordinates for the route of the first group, that part starts with      
-**`"waypoints":`**   
 * Copy entire first group, and paste it right behind it, then name it `"name": "Test",`   
 * In this newly created group called test find `"waypoints":` and delete everything within [] brackets but the first line.
 * Now ALT+TAB back to the editor and press the "P" key, VPPAdminTools will automatically copy the coordinates you are standing on into your clipboard. 
