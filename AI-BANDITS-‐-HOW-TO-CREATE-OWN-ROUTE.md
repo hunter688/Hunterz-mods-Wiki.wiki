@@ -22,7 +22,7 @@ I will assume that you are familiar with using Admin Tools. Sign in and in the m
 This method assumes that you are familiar with DayZ Editor and how to work with it. If you are not, read the guide and watch some videos, its not a rocket science. So for starters fire up your launcher and uncheck every mod except **CF**, **Dab's Framework**, ofcourse the **map** you want to get the coordinates if its a moded map on **and DayZ Editor**. Unfortunately this HAS TO BE DONE in default DayZ launcher, not DZSA Launcher. Press "Play" and pick your desired map.
 
 * In Editor open map by pressing "M" and get to the place you want the coordinates from using middle mouse button
-* Open the assets browser on the left side and find barrels or anything that has more color variants. I am using barrels myslef so in this explanation i will talk about barrels.
+* Open the assets browser on the left side and find barrels or anything that has more color variants. I am using barrels myself so in this explanation i will talk about barrels.
 * Now all you realy have to do, is remember the order in which the barrels are displayed in the assets browser.   
 This order is as follows **Green -> Blue -> Red -> Yellow.** It is very important to remember this order.
 * Now simply drag and drop the barrels in that order and create the route you want. When you have your route finished, simply export the file as a .map format.
