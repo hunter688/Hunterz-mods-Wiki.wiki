@@ -66,7 +66,7 @@ This part is for defining weapons and weapon sets. You can use predefined preset
 **or mixed**  
 `"weaponpool": ["Predefined_AKM","CombatKnife","Hatchet"],`  
 
-**If you use the first method** without "predefined_" prefix, all **weapons will be WITHOUT attachments**, this is a good way to use melee weapons like baseball bats, axes, knifes and so on. Weapons are picked RANDONLY, if you want something to have higher chance to be drawn you have to repeat it several times like this:   
+**If you use the first method** without "predefined_" prefix, all **weapons will be WITHOUT attachments**, this is a good way to use melee weapons like baseball bats, axes, knifes and so on. **Weapons are picked RANDOMLY**, if you want something to have higher chance to be drawn you have to repeat it several times like this:   
 `"weaponpool": ["Hatchet","Hatchet","Hatchet","Hatchet","CombatKnife"],` with this Hatchet has a chance of 1:4 that it will be used instead of combat knife, the more times you repeat this, the higher the chance. If you want a **100% chance**, use only **one specific item**.
 
 ### `"accuracy":`
