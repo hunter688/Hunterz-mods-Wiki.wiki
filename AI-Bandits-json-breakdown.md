@@ -45,7 +45,6 @@ Tells the game which faction is the group part of. Values Bandits or Guards.
 ### `"waypoints":`   
 **Array**   
 This part is an array of coordinates that determine the NPC group planed route from point A to point B.   
-You can learn how to get these coordinated for routes in [this video](https://www.youtube.com/watch?v=DEYRPOQfRU4)
 
 ### `"npcclasses":`
 **Array**   
