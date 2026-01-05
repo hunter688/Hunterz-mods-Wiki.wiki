@@ -1,6 +1,6 @@
 > 1. **`DD_dogtype01`** - German Shepherd **(Raider)**
 > 1. **`DD_dogtype02`** - German Shepherd **(Ozzy)**
-> 1. **`DD_dogtype03 `**- Siberian Husky
+> 1. **`DD_dogtype03`** - Siberian Husky
 > 1. **`DD_dogtype04`** - Czechoslovakian Wolfdog
 > 1. **`DD_dogtype05`** - German Shepherd **(Brit)**
 > 1. **`DD_dogtype06`** - Golden Retriever
