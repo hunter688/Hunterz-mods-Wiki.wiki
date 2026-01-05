@@ -12,7 +12,7 @@ I will assume that you are familiar with using Admin Tools. Sign in and in the m
 * Now you can **ALT+TAB back to Windows** desktop and **open the AI Bandits json named DynamicAIB.json**. Open this file in a Notepad++, VisualStudio or any other Markup editor.
 * Copy entire first group, and paste it right behind it, then name it `"name": "Test",`   
 * In this newly created group called test find `"waypoints":` and delete everything within [] brackets but the first line.
-* Now ALT+TAB back to the editor and press the "P" key, VPPAdminTools will automatically copy the coordinates you are standing on into your clipboard. 
+* Now ALT+TAB back to the game and press the "P" key, VPPAdminTools will automatically copy the coordinates you are standing on into your clipboard. 
 * Now back to the json and paste your first coordinates as a start of the route.
 * This way you can port across the entire route and get every coordinate you need by pressing "P" and paste in into your json. It is a bit slow, but gets the job done.
 
