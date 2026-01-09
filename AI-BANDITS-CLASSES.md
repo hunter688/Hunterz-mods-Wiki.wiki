@@ -18,3 +18,14 @@
 1.  **`BanditAI_Rolf`**
 1.  **`BanditAI_Seth`**
 1.  **`BanditAI_Taiki`**
+1.  **`BanditAI_Eva`**
+1.  **`BanditAI_Frida`**
+1.  **`BanditAI_Gabi`**
+1.  **`BanditAI_Helga`**
+1.  **`BanditAI_Irena`**
+1.  **`BanditAI_Judy`**
+1.  **`BanditAI_Keiko`**
+1.  **`BanditAI_Linda`**
+1.  **`BanditAI_Maria`**
+1.  **`BanditAI_Naomi`**
+1.  **`BanditAI_Baty`**
