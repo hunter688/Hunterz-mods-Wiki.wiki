@@ -15,7 +15,7 @@ I will assume that you are familiar with using Admin Tools. Sign in and in the m
 * Now ALT+TAB back to the game and press the "P" key, VPPAdminTools will automatically copy the coordinates you are pointing at on into your clipboard. 
 * Now back to the json and paste your first coordinates as a start of the route.
 * This way you can port across the entire route and get every coordinate you need by pressing "P" and paste in into your json. It is a bit slow, but gets the job done.   
-* **REMEMBER THAT ONLY COORDINATES WHICH YOU ARE POINTING AT WITH YOUR CROSSHAIR ARE TAKEN. I STRONGLY SUGGEST TO PLACE AN ITEM ON THE GROUND AND GET THE COORDINATES OF THAT ITEM BY POINTING ON IT AND PRESSING "P"** THIS IS DOUBLE IMPORTANT IN BUILDING, IF YOU DO NOT DO IT, YOU WILL GET COORDINATES OF THE BUILDING ITSELF
+* **REMEMBER THAT ONLY COORDINATES WHICH YOU ARE POINTING AT WITH YOUR CROSSHAIR ARE TAKEN. I STRONGLY SUGGEST TO PLACE AN ITEM ON THE GROUND AND GET THE COORDINATES OF THAT ITEM BY POINTING ON IT AND PRESSING "P" THIS IS DOUBLE IMPORTANT IN BUILDING, IF YOU DO NOT DO IT, YOU WILL GET COORDINATES OF THE BUILDING ITSELF**
 
 ***
 
