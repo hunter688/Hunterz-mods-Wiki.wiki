@@ -83,7 +83,7 @@ This block contains AI Bandits properties such as clothing slots (head, mask, bo
 
 ### `"SniperLocations":`
 **Array**   
-This block is for your snipers, different style of NPCs who are using triggers to focus on a certain location to shoot upon whatever enters the trigger area. This block's structure is exactly the same as for patrols, except for 3 additional values. These are niper specific additional data.
+This block is for your snipers, different style of NPCs who are using triggers to focus on a certain location to shoot upon whatever enters the trigger area. This block's structure is exactly the same as for patrols, except for 3 additional values. These are sniper specific additional data.
 
 ### `"positions":`
 **Array**   
