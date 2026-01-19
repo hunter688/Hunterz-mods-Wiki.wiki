@@ -98,7 +98,7 @@ Coordinates for the sniper trigger, its size is fixed, but possition can be alte
 
 ### `"PredefinedWeapons":`
 **Array**   
-This part is for building weapon presets, it contains weapons class names as well as classname weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix.   
+This part is for building weapon presets, it contains weapons class names as well as classnames of the weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix.   
 
 `"name": "Predefined_AKM",` - This is the name of the preset, you can name it however you want   
 `"weapon": "AKM",` - The actual class name of the gun, class names can be found in types   
