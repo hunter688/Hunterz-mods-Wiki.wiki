@@ -1,5 +1,5 @@
 This section will describe how you can change/add weapons and clothes of your choice to the NPCs.
-I cannot believe i have to write this, but here we go. Everything for the patrols and snipers is in a cofig file named DynamicAIB.json.   
+I cannot believe i have to write this, but here we are. Everything for the patrols and snipers is in a cofig file named DynamicAIB.json.   
 ## GUNS AND MELEE WEAPONS
 To change the weapons, go to DynamicAIB.json and find this line at the very bottom of the file  
 **`"PredefinedWeapons":`**   
