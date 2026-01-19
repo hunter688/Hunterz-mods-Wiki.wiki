@@ -3,7 +3,7 @@
 ## WHAT THIS MOD DOES
 This mod adds AI NPCs which are based on Infected simulation rather than player simulation used by other AI mods. 
 It is completely different than any other AI mod. The **biggest benefit of infected simulation is very low server resources consumption** compared to player based AI.
-So this mod is aiming at server owners who want simple leightweight and fun AI mod without various dependencies.
+So this mod is aiming at server owners who want simple lightweight and fun AI mod without various dependencies.
 
 Using Infected simulation however has its drawbacks and limitations. 
 On the other hand you can save a lot of server resources by bypassing 
