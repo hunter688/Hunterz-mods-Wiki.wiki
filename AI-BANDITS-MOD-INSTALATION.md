@@ -17,4 +17,5 @@ In this folder you will find a subfolder named "AI_Bandits" and inside this a de
 **Now stop the server again** and go to @AI Bandits/Doc folder where you can find a few additional example configs for various maps like Livonia, Chernarus, Namalsk, Bitterroot and so on, feel free to copy the json file for your map to AI_Bandits subfolder in your config, profile or instance folder and tweak it to your liking. After you are done tweaking the file, rename it to **DynamicAIB.json**   
 If you do not find a config for your map, it means that the map is not used that much and you have to edit the default config yourself.
 
-A BIG THANK YOU TO [<img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/1741ab2a-9f0f-4ada-bdbb-73d2768dc143" />](https://youtu.be/jRzCd2U2Vus?si=OxLtEvi9jQGhuMjP) FOR HOW-TO VIDEO
+## A Big thank you to [Scalespeeder Gaming](https://www.youtube.com/@ScalespeederGaming) for his how-to video   
+[<img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/1741ab2a-9f0f-4ada-bdbb-73d2768dc143" />](https://youtu.be/jRzCd2U2Vus?si=OxLtEvi9jQGhuMjP) FOR HOW-TO VIDEO
