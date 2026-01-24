@@ -80,7 +80,7 @@ Defines the procentual chance for the NPC or patrol to throw the grenades, value
 
 ### `"dog":`
 **Integer**   
-Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to 30 for dog type or 0 to disable dog completely. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**. List of DayZ-Dog dogs can be found [here](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ%E2%80%90DOG-CLASSES)
+Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to 35 for dog type or 0 to disable dog completely. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**. List of DayZ-Dog dogs can be found [here](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ%E2%80%90DOG-CLASSES)
 
 ### `"npcproperties":`   
 **Object**  
