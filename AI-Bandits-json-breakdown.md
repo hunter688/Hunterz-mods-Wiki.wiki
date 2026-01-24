@@ -74,12 +74,16 @@ This part is for defining weapons and weapon sets. You can use predefined preset
 **Integer**   
 Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are. AI Bandits cannot "use" things per-se, so **whether there is an optics** or flashlight on the weapon **doesnt matter**, it has no impact on the accuracy. Shooting is build upon technology called raycast which assures that AI will shoot only what it actually sees. Imagine it like sun rays but for eyes, if there is nothing, the rays go throught, if there is something in the way the rays cant go through and it casts a shadow. Raycast works same way
 
+### `"grenadechance"`   
+Defines the chance for the NPC or patrol to throw the grenades, value 1-100 and -1 to disable completely
+
 ### `"dog":`
 **Integer**   
 Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to 30 for dog type or 0 to disable dog completely. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**. List of DayZ-Dog dogs can be found [here](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ%E2%80%90DOG-CLASSES)
 
 ### `"npcproperties":`
-This block contains AI Bandits properties such as clothing slots (head, mask, body, vest and so on) as well as loot definition
+This block contains AI Bandits properties such as clothing slots (head, mask, body, vest and so on) as well as loot definition   
+If a mask (any, even balaclava) is present in Mask slot, the dog (if present) will autoequip dog gas mask
 
 ### `"SniperLocations":`
 **Array**   
