@@ -75,7 +75,7 @@ This part is for defining weapons and weapon sets. You can use predefined preset
 Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are. AI Bandits cannot "use" things per-se, so **whether there is an optics** or flashlight on the weapon **doesnt matter**, it has no impact on the accuracy. Shooting is build upon technology called raycast which assures that AI will shoot only what it actually sees. Imagine it like sun rays but for eyes, if there is nothing, the rays go throught, if there is something in the way the rays cant go through and it casts a shadow. Raycast works same way
 
 ### `"grenadechance":`   
-Defines the procentual chance for the NPC or patrol to throw the grenades, value 1-100 and -1 to disable completely
+Defines the procentual chance for the NPC or patrol to throw the grenades, value 1-100 (-1 to disable completely)
 
 ### `"dog":`
 **Integer**   
