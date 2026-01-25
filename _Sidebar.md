@@ -5,3 +5,5 @@
 [AI BANDITS CREATING ROUTES](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-%E2%80%90-HOW-TO-CREATE-OWN-ROUTE)   
 [AI BANDITS AND SPAWNER BUBAKU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-and-SpawnerBubaku)   
 [AI BANDITS ADDING GEAR](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/HOW-TO-ADD-GEAR-TO-NPCs)
+
+### **[DAYZ DOG](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ-DOG-MOD)**
