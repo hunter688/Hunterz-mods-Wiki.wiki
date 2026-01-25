@@ -18,4 +18,4 @@ In this folder you will find a subfolder named "AI_Bandits" and inside this a de
 If you do not find a config for your map, it means that the map is not used that much and you have to edit the default config yourself.
 
 ## A Big thank you to [Scalespeeder Gaming](https://www.youtube.com/@ScalespeederGaming) for his how-to video   
-[<img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/1741ab2a-9f0f-4ada-bdbb-73d2768dc143" />](https://youtu.be/jRzCd2U2Vus?si=OxLtEvi9jQGhuMjP) FOR HOW-TO VIDEO
+[<img width="1121" height="628" alt="image" src="https://github.com/user-attachments/assets/1741ab2a-9f0f-4ada-bdbb-73d2768dc143" />](https://youtu.be/jRzCd2U2Vus?si=OxLtEvi9jQGhuMjP)
