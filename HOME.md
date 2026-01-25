@@ -1,5 +1,5 @@
 ### MODS
-* [BANDITS AI](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-AI-DAYZ-MOD)
+* [BANDITS AI](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-DAYZ-MOD)
 * [DAYZ DOG](#)
 * [DAYZ HORSE](#)
 * [DAYZ BICYCLE](#)
