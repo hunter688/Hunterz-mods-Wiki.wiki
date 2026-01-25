@@ -7,3 +7,4 @@
 [AI BANDITS ADDING GEAR](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/HOW-TO-ADD-GEAR-TO-NPCs)
 
 ### **[DAYZ DOG](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ-DOG-MOD)**
+[TERRITORIES AND YOU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/TERRITORIES-AND-YOU)
