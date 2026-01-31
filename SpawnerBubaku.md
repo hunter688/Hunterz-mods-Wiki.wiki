@@ -7,6 +7,7 @@ It was originaly designed for the server **Living off the Land Namalsk | PvE** t
 <img width="750" height="375" alt="image" src="https://github.com/user-attachments/assets/5e13b771-56f8-4856-ab18-6ec84bd69d26" />   
 
 
+
 **Trigger** is an "area" so to speak, which when crossed or entered, **will spawn predefined thing or entity on predefined coordinates**. This system can be used to spawn various entities (zombies, custom creatures and so on), gear or newly AI Bandits on various places as you progress through a bunker, dungeon or any kind of moded area. Triggers can have various forms, it can be a cylinder shape, rectangle shape, square shape a line or a point. Using this system also spares server resources as these things or entities spawn only under certain conditions as you cross the trigger.   
 
 As mentioned above, this is a serverside mod, this means you have to set it up as such. Instead of adding it to your command line the usual way, you have to add it like this 
