@@ -13,7 +13,9 @@ For smoother experience you should set up the possition of the group you want to
 **`"faction": "Guards",`**   
 **`"waypoints": ["50000 50000 50000"],`**   
 
-These very **high coordinates** make sure that this group initially **spawns OUTSIDE of the map** and is **ready for being called by SpawnerBubaku trigger** to spawn elsewhere
+These very **high coordinates** make sure that this group initially **spawns OUTSIDE of the map** and is **ready for being called by SpawnerBubaku trigger** to spawn elsewhere.   
+
+**PLEASE NOTE THAT UNDER CERTAIN CONDITIONS THE AI MAY WALK THROUGH WALLS AND INTERACT WEIRDLY WITH THE SURROUDINGS. THIS IS CAUSE BY EITHER BAD (OR NONE) NAVMESH. THIS HAPPENS ESPECIALLY IN AREAS MADE IN DAYZ EDITOR AS DAYZ EDITOR DOES NOT CREATE NAVMESHES ON ITS OWN, FOR PROPERLY WORKING NAVMESH YOU HAVE TO USE BULDOZER (TERRAIN EDITOR). ITS A BOHEMIA INTERACTIVE THING AND MODDERS CANNOT DO ANYTHING ABOUT IT**
 
 ![DynamicAIB_Match](https://github.com/user-attachments/assets/870eb815-0309-4044-bea9-218ceebce9a7)
 ![BubakuMatch](https://github.com/user-attachments/assets/1f9b228a-a06d-4b41-a45b-acfc55868a6e)
