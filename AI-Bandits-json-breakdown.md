@@ -27,7 +27,7 @@ Debug function for admins only, its a switch to turn the visibility of sniper tr
 **Switch**   
 Switch to turn the NPCs by helicrash sites on or off
 
-### `"cardamage": 0,`
+### `"cardamage":`
 Switch to turn car and its crew damage on and off
 
 ### `"GroupLocations":`
