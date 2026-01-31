@@ -11,8 +11,8 @@ Dogs have 3 modes they can operate in
 - Stay in place (waiting mode)   
 
 Your dog can accompany you even in your car and you can control him with emotes.   
-You can call on him by whistling if he gets lost (see your keybinds in options menu of the game).  
-Watch for you buddy carefully, when dogs gets way too injured, they die!  
+You can call him by whistling if he gets lost (see your keybinds in options menu of the game).  
+Watch for your buddy carefully, when dogs gets way too injured, they die!  
 The dog logs off and on with you so there is no chance that someone will kill him when you are not online.  
-If you die, you will ofcourse lose your buddy.  
-Dogs, just like any other animal, are deployed on the server either by using territory files. These files are shipped with the mod, or by creating the above mentioned Dog Houses.
+If you die, you will, ofcourse, lose your buddy.  
+Dogs, just like any other animal, are deployed on the server either by using territory files, these files are shipped with the mod, or by creating the above mentioned Dog Houses.
