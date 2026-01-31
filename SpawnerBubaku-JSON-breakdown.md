@@ -26,7 +26,7 @@ Used to defined sphere shape trigger - center is triggerpos
 Used to define the cylinder shape of the trigger, cylinder is defined by radius and height   
 
 **`"notificication":`**   
-Text that will show up when the trigger are is crossed or entered (very usefull for debugging)   
+Text that will show up when the trigger is crossed or entered (very usefull for debugging)   
 
 **`"notificationtime": `**  
 Time interval (in seconds) of how long the notification message (the text above) should be visible   
