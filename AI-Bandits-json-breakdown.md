@@ -27,6 +27,9 @@ Debug function for admins only, its a switch to turn the visibility of sniper tr
 **Switch**   
 Switch to turn the NPCs by helicrash sites on or off
 
+### `"cardamage": 0,`
+Switch to turn car and its crew damage on and off
+
 ### `"GroupLocations":`
 **Array**   
 An array of patrols you have created, this block contains every single group of NPCs with all its properties like coordinates, names, clothes and so on
