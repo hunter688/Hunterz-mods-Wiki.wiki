@@ -5,7 +5,7 @@ Value 0-100, higher number produce more verbose logging
 Array with the list of locations   
 
 **`"name":`**  
-Name of locations, this name can be informative BUT, when AI Bandit mod is installed and this name matches one of the groups in AI Bandits json confing, it will spawn that group   
+Name of the trigger, this name can be informative BUT, when AI Bandit mod is installed and this name matches one of the groups in AI Bandits json confing, it will spawn that group   
 
 **`"workinghours":`**   
 Time interval (game time) when the trigger should be operational   
