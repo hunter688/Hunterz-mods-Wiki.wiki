@@ -55,7 +55,7 @@ An array of patrols you have created, this block contains every single group of 
 ### `"name":`
 **String**   
 The name of the group, this name has 2 functions.   
-First is just informative, for you to know where the NPC group actually is. The other purpose is to spawn certain NPC group using triggers with SpawnerBubaku mod. If any patrols name is added into Spawnerbubaku json **`name:`** parameter it will spawn that group by rules defined in SpawnerBubaku, but with properties defined in DynamicAIB.json like weapons, group composition, dog, whether it throws grenades or not a so on 
+First is just informative, for you to know where the NPC group actually is. The other purpose is to spawn certain NPC group using triggers with SpawnerBubaku mod. If any patrols name is added into Spawnerbubaku json **`name:`** parameter it will spawn that group by rules defined in SpawnerBubaku, but with properties defined in DynamicAIB.json like weapons, group composition, dog, whether it throws grenades or not a so on. **Snipers cannot be spawned by SpawnerBubaku** using this method as trigger cannot spawn another trigger  
 example:   
 
 `"name": "Balota",`
