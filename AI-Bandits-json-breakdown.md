@@ -19,37 +19,61 @@ Elements inside array are separated by commas. Content of the array can hold mix
 This line represents
  the current version of the mod, **never change this on your own**
 
+***
+
 ### `"showtriggers":`
 **Switch**   
-Debug function for admins only, its a switch to turn the visibility of sniper triggers on or off. Always set this to 0 after you are done debuging
+Debug function for admins only, its a switch to turn the visibility of sniper triggers on or off.   
+Trigger is shown as blue box on a target location, it can be adjuted dirrection - wise, but not distance-wise, this is because   
+limited range of NPC  reaction, making triggers in a distance they cannot see on would make no sense.   
+Remeber to always set this to 0 after you are done debuging
+
+***
 
 ### `"crashsites":`
 **Switch**   
-Switch to turn the NPCs by helicrash sites on or off
+Switch to turn the NPCs by helicrash sites on or off. AI Bandits allows you to place either entire patrols or loners one by one to crashes.   
+For now it only supports helicras sites. You should remember one thing when deciding whether to use this feature or not, AI Bandits are unpredictable   
+and tend to walk away if they chose so, by turning this on you may end up with AI freely wandering around the map as often is the case.   
+They do not behave like the other AI standing and guarding the crrashed helicopter, so take this into consideration
+
+***
 
 ### `"cardamage":`
 **Switch**   
-Switch to turn car and its crew damage on and off
+Switch to turn car and its crew damage on and off. This is selfexlanatory i guess, it allows the AI Bandits deal damage to passing car and its passengers.  
+For now, the higher the speed, the higher probability that the AI actually hits the car and destroys the components (radiator, wheels or sparkplug) and one-taps the crew inside due to bulltet velocity and car velocity being actually additive. It will work this way untill we figure out some appropriate way to take the car speed into account
+
+***
 
 ### `"GroupLocations":`
-**Array**   
+**Object**   
 An array of patrols you have created, this block contains every single group of NPCs with all its properties like coordinates, names, clothes and so on
+
+***
 
 ### `"name":`
 **String**   
-The name of the group, this name has 2 functions. First is just informative for you to know where the NPC group actually is. The other purpose is to spawn this NPC group using triggers with SpawnerBubaku mod. But about that we talk later.
+The name of the group, this name has 2 functions.   
+First is just informative, for you to know where the NPC group actually is. The other purpose is to spawn certain NPC group using triggers with SpawnerBubaku mod. If any patrols name is added into Spawnerbubaku json **`name:`** parameter it will spawn that group by rules defined in SpawnerBubaku, but with properties defined in DynamicAIB.json like weapons, group composition, dog, whether it throws grenades or not a so on 
 example:   
 
 `"name": "Balota",`
 
+***
+
 ### `"faction":`
 **String**   
 Tells the game which faction is the group part of. Values **Bandits** or **Guards**. There is difference between Guards and Bandits.  
-**Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies** and are attacked by zombies
+**Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies, Bandits and animals marked with IsDangerous flag** like bears or wolves. Guards are attacked by zombies but can defend themselves.
+
+***
 
 ### `"waypoints":`   
 **Array**   
 This part is an array of coordinates that determine the NPC group planed route from point A to point B.   
+
+***
 
 ### `"npcclasses":`
 **Array**   
@@ -59,6 +83,8 @@ Lets take model named Irena. By adding the **BanditAI_** prefix you will tell th
 The amount of class names always equals the amount of NPCs in the patrol
 
 `"npcclasses": ["BanditAI_Irena"],`
+
+***
 
 ### `"weaponpool":`
 **Array**   
@@ -74,41 +100,53 @@ This part is for defining weapons and weapon sets. You can use predefined preset
 **If you use the first method** without "predefined_" prefix, all **weapons will be WITHOUT attachments**, this is a good way to use melee weapons like baseball bats, axes, knifes and so on. **Weapons are picked RANDOMLY**, if you want something to have higher chance to be drawn you have to repeat it several times like this:   
 `"weaponpool": ["Hatchet","Hatchet","Hatchet","Hatchet","CombatKnife"],` with this Hatchet has a chance of 1:4 that it will be used instead of combat knife, the more times you repeat this, the higher the chance. If you want a **100% chance**, use only **one specific item**.
 
+***
+
 ### `"accuracy":`
 **Integer**   
 Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, the more accurate NPCs are. AI Bandits cannot "use" things per-se, so **whether there is an optics** or flashlight on the weapon **doesnt matter**, it has no impact on the accuracy. Shooting is build upon technology called raycast which assures that AI will shoot only what it actually sees. Imagine it like sun rays but for eyes, if there is nothing, the rays go throught, if there is something in the way the rays cant go through and it casts a shadow. Raycast works same way
 
+***
+
 ### `"grenadechance":`  
 **Integer**   
-Defines the procentual chance for the NPC or patrol to throw the grenades, value 1-100 (-1 to disable completely)
+Defines the procentual chance for the NPC or patrol to throw the grenades, value 1-100 (-1 to disable completely). When setting this up remember, that grenades are very dangerous and are doing very high damage. AI Bandits take cover when they throw the grenades to prevent injury
+
+***
 
 ### `"dog":`
 **Integer**   
 Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd and so on. You have to install DayZ-Dog mod to use this feature. Values 1 to 35 for dog type or 0 to disable dog completely. Only the group leader who is randomly picked from the NPC pool does have a dog, so there is **one dog per group**. List of DayZ-Dog dogs can be found [here](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/DAYZ%E2%80%90DOG-CLASSES)
 
+***
+
 ### `"npcproperties":`   
 **Object**  
-This block contains AI Bandits properties such as clothing slots (head, mask, body, vest and so on) as well as loot definition   
-If a mask (any, even balaclava) is present in Mask slot, the dog (if present) will autoequip dog gas mask
+This block contains AI Bandits properties such as clothing slots (head, mask, body, vest, gloves and so on) as well as loot definition   
+If a mask (any, even balaclava) is present in Mask slot, the dog (if present) will autoequip dog gas mask. AI Bandits can wear and use headtorches, headtorches will autoswitch on when in dark area or at night, even without the battery
 
-### `"SniperLocations":`
+***
+
+### `"SniperLocations":`   
 **Array**   
 This block is for your snipers, different style of NPCs who are using triggers to focus on a certain location to shoot upon whatever enters the trigger area. This block's structure is exactly the same as for patrols, except for 3 additional values. These are sniper specific additional data.
 
-### `"positions":`
+**`"positions":`**   
 **Array**   
 This is an array that defines the positions snipers will spawn on, you can use either one fixed possition for the sniper to spawn at all times or you can use multiple coordinates to spawn the sniper randomly on any of these coordinates.
 
-### `"fixedpos":`
+**`"fixedpos":`**   
 **Switch**  
 Should the sniper NPC try to be in the place at all times without moving? This is experimental feature and may or may not work, values are 1=true (yes), 0=false (no)
 
-### `"triggerpos":`
+**`"triggerpos":`**   
 Coordinates for the sniper trigger, its size is fixed, but possition can be altered. You can enable vizual representation of the triggers by setting `"showtriggers":` value to 1
+
+***
 
 ### `"PredefinedWeapons":`
 **Array**   
-This part is for building weapon presets, it contains weapons class names as well as classnames of the weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix.   
+This part is for building weapon presets, it contains weapons class names as well as classnames of the weapon attachments like optics, butstocks, hanguards, magazines, ghillie wraps and so on and it always needs to have the Predefined_ prefix.   Remeber that not different attachments fit different weapon types, so pay attention when listing them
 
 `"name": "Predefined_AKM",` - This is the name of the preset, you can name it however you want   
 `"weapon": "AKM",` - The actual class name of the gun, class names can be found in types   
