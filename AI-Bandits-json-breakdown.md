@@ -24,7 +24,7 @@ This line represents
 ### `"showtriggers":`
 **Switch**   
 Debug function for admins only, its a switch to turn the visibility of sniper triggers on or off.   
-Trigger is shown as blue box on a target location, it can be adjuted direction - wise, but not distance-wise, this is because   
+Trigger is shown as blue box on a target location, it can be adjusted direction - wise, but not distance-wise, this is because   
 limited range of NPC  reaction, making triggers in a distance they cannot see on would make no sense.   
 Remeber to always set this to 0 after you are done debuging
 
