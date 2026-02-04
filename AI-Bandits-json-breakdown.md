@@ -35,13 +35,13 @@ Remeber to always set this to 0 after you are done debuging
 Switch to turn the NPCs by helicrash sites on or off. AI Bandits allows you to place either entire patrols or loners one by one to crashes.   
 For now it only supports helicrash sites. You should remember one thing when deciding whether to use this feature or not, AI Bandits are unpredictable   
 and tend to walk away if they chose so, by turning this on you may end up with AI freely wandering around the map as often is the case.   
-They do not behave like the other AI standing and guarding the crrashed helicopter, so take this into consideration
+They do not behave like the other AI standing and guarding the crashed helicopter, so take this into consideration
 
 ***
 
 ### `"cardamage":`
 **Switch**   
-Switch to turn car and its crew damage on and off. This is selfexlanatory i guess, it allows the AI Bandits deal damage to passing car and its passengers.  
+Switch to turn car and its crew damage on and off. This is selfexlanatory i guess, it allows the AI Bandits to deal damage to passing car and its passengers.  
 For now, the higher the speed, the higher probability that the AI actually hits the car and destroys the components (radiator, wheels or sparkplug) and one-taps the crew inside due to bulltet velocity and car velocity being actually additive. It will work this way untill we figure out some appropriate way to take the car speed into account
 
 ***
