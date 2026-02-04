@@ -33,7 +33,7 @@ Remeber to always set this to 0 after you are done debuging
 ### `"crashsites":`
 **Switch**   
 Switch to turn the NPCs by helicrash sites on or off. AI Bandits allows you to place either entire patrols or loners one by one to crashes.   
-For now it only supports helicras sites. You should remember one thing when deciding whether to use this feature or not, AI Bandits are unpredictable   
+For now it only supports helicrash sites. You should remember one thing when deciding whether to use this feature or not, AI Bandits are unpredictable   
 and tend to walk away if they chose so, by turning this on you may end up with AI freely wandering around the map as often is the case.   
 They do not behave like the other AI standing and guarding the crrashed helicopter, so take this into consideration
 
