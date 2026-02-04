@@ -110,7 +110,7 @@ Defines the accuracy of NPCs, values are from 0 to 100, the higher the value, th
 
 ### `"grenadechance":`  
 **Integer**   
-Defines the procentual chance for the NPC or patrol to throw the grenades, value 1-100 (-1 to disable completely). When setting this up remember, that grenades are very dangerous and are doing very high damage. AI Bandits take cover when they throw the grenades to prevent injury
+Defines the percentual chance for the NPC or patrol to throw the grenades, value 1-100 (-1 to disable completely). When setting this up remember, that grenades are very dangerous and are doing very high damage. AI Bandits take cover when they throw the grenades to prevent injury
 
 ***
 
