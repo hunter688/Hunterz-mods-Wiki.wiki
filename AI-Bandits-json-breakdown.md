@@ -65,7 +65,7 @@ example:
 ### `"faction":`
 **String**   
 Tells the game which faction is the group part of. Values **Bandits** or **Guards**. There is difference between Guards and Bandits.  
-**Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies, Bandits and animals marked with IsDangerous flag** like bears or wolves. Guards are attacked by zombies but can defend themselves.
+**Bandits do not attack zombies** and are not attacked by zombies. **Guards do attack zombies, Bandits, players who mean imminent danger (raised weapons or hands) and animals marked with IsDangerous flag** like bears or wolves. Guards are attacked by zombies but can defend themselves.
 
 ***
 
