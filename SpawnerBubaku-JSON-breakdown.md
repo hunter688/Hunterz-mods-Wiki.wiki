@@ -20,7 +20,7 @@ Coordinates of the possition you want the trigger to be
 Two points that are defining box shaped trigger (upper left corner and lower right corner), it is relative to the position of trigger  
 
 **`"triggerradius":`**   
-Used to defined sphere shape trigger - center is triggerpos  
+Used to define sphere shape trigger - center is triggerpos  
 
 **`"triggercylradius":`** and **`"triggercylheight":`**   
 Used to define the cylinder shape of the trigger, cylinder is defined by radius and height   
