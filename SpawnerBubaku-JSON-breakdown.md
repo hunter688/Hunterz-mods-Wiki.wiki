@@ -11,7 +11,7 @@ Name of the trigger, this name can be informative BUT, when AI Bandit mod is ins
 Time interval (game time) when the trigger should be operational   
 
 **`"triggerdependency":`**   
-List of trigger names on which that trigger depends (you can leave it empty if no dependecy is required)   
+List of trigger names on which that trigger depends (you can leave it empty if no dependency is required)   
 
 **`"triggerpos":`**   
 Coordinates of the possition you want the trigger to be  
