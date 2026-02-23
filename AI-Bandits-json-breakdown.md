@@ -125,6 +125,10 @@ Numbers representing types of dogs like Dobermann, Rottweiler, German Shepperd a
 This block contains AI Bandits properties such as clothing slots (head, mask, body, vest, gloves and so on) as well as loot definition.      
 If a mask (any, even balaclava) is present in Mask slot, the dog (if present) will autoequip dog gas mask. AI Bandits can wear and use headtorches, headtorches will autoswitch on when in dark area or at night, even without the battery
 
+### `"loot":`    
+**Array**
+This part is for defining loot that the NPC drops when killed. Loot drop is randomized. If you want to set a priority to some item (the chance that it drops), but retain randomization, just repeat the item you preffer. The more times this item is repeated, the higher the chance.   
+**`"loot": ["Apple", "Apple", "Apple", "Apple", "Knife"] `**
 ***
 
 ### `"SniperLocations":`   
