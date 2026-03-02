@@ -10,4 +10,5 @@
 [TERRITORIES AND YOU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/TERRITORIES-AND-YOU)   
 
 ### **[SPAWNER BUBAKU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/SpawnerBubaku)**
-[SPAWNER BUBAKU JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/SpawnerBubaku-JSON-breakdown)
+[SPAWNER BUBAKU JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/SpawnerBubaku-JSON-breakdown)   
+[SPAWNER BUBAKU DOOR ADD-ON BY BUDDY](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/Spawner-Bubaku-Doors-Add%E2%80%90on)
