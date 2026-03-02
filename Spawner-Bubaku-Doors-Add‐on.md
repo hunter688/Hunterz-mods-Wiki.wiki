@@ -2,7 +2,7 @@
 ![BubakuDoors](https://github.com/user-attachments/assets/659cb924-bf39-45bc-adbc-aadc192d2db3)
 
 
-## **Spawner Bubaku Doors Add-on by Buddy**   
+## [**Spawner Bubaku Doors Add-on by Buddy**](https://steamcommunity.com/sharedfiles/filedetails/?id=3676586330)   
 
 The initial idea of this mod was to give all your Editor made location time to initialize.
 There is a small problem with spawning NPC with Spawner Bubaku. They tend to walk through walls, various obstacles or fall through floor. This behavior is caused by the custom location not being fully initialized and/or lacking navmesh definition.   
