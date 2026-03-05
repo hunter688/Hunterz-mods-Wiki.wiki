@@ -16,6 +16,34 @@ It has no relation to Spawner Bubaku itself, you do not need to insert anything 
 Bellow you can see a screenshot with the proper usage of the vault doors along with properly placed trigger   
 
 ***
+## JSON BREAKDOWN
 
+### `"ConfigVersion": "23 02 2026",`
+Nothing you should be worried about, don't touch it
+***
+### `"ClientEffectsConfig":`
+This Object contains all the stuff
+***
+### `"workingstarttime":`
+Hour when the doors should start accepting cards/keys   
+Value from 0 up to 24   
+### `"workingendtime":  ` 
+Hour when the doors should stop accepting cards/keys   
+Value from 0 up to 24   
+
+**These two values basically represents the time of the day when the doors should actually work (be openable).
+For entire day insert start at 0 and end at 24**
+***
+### `"BubakuDoorsTimer":`   
+Time period between using the card/key and the doors actually start to open   
+This is the main feature and purpose of this mod. Time is set in seconds. So lets take a example. You want the doors actually open 5 minutes after card/key was used on them, in that case value will be 300, since 300 seconds is obviously 5 minutes
+***
+### `"BubakuDoorsSound": `
+Soundset that should be used while the doors are opening. Usefull when you know how to make own sounds and soundsets.   
+Default value `"BubakuDoor_Distant_SoundSet"`
+***
+### `"BubakuDoorsReqKeycard":`   
+Class of the item that will open the door. It can be anything, vanilla cards, moded keys, lockpicks, anything.
+There is a callback turning the value to vanilla PunchedCard if left empty 
 
 <img width="1529" height="455" alt="image" src="https://github.com/user-attachments/assets/85035c2b-8651-4702-9dbb-ef4e221c0606" />
