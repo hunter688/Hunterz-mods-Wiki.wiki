@@ -15,7 +15,9 @@ This time interval allows the Editor area to fully initialize thus preventing th
 It has no relation to Spawner Bubaku itself, you do not need to insert anything from this mod into SpawnerBubaku itself, it simply provides time interval for the AI spawned with Bubaku to spawn PROPERLY without defects like falling through floors and so on.   
 Bellow you can see a screenshot with the proper usage of the vault doors along with properly placed trigger   
 
-***
+<img width="1529" height="455" alt="image" src="https://github.com/user-attachments/assets/85035c2b-8651-4702-9dbb-ef4e221c0606" />
+
+
 ## JSON BREAKDOWN
 
 ### `"ConfigVersion": "23 02 2026",`
@@ -46,4 +48,3 @@ Default value `"BubakuDoor_Distant_SoundSet"`
 Class of the item that will open the door. It can be anything, vanilla cards, moded keys, lockpicks, anything.
 There is a callback turning the value to vanilla PunchedCard if left empty 
 
-<img width="1529" height="455" alt="image" src="https://github.com/user-attachments/assets/85035c2b-8651-4702-9dbb-ef4e221c0606" />
