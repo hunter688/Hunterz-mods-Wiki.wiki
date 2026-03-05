@@ -48,6 +48,6 @@ Default value `"BubakuDoor_Distant_SoundSet"`
 Class of the item that will open the door. It can be anything, vanilla cards, moded keys, lockpicks, anything.
 There is a callback turning the value to vanilla PunchedCard if left empty 
 
-### USING THIS MOD IN YOUR SERVER PACKS (REPACKING) IS ALLOWED. THIS MOD OR ITS DERIVATES CANNOT BE UNDER ANY CISRCUMSTANCES SOLD
+### USING THIS MOD IN YOUR SERVER PACKS (REPACKING) IS ALLOWED. THIS MOD AND/OR ITS DERIVATES CANNOT BE UNDER ANY CISRCUMSTANCES SOLD
 ## !! IT IS FORBIDDEN TO USE THIS MOD OR MAKE IT A PART OF STANDALONE PROJECTS, LIKE MAPS, CUSTOM AREAS OR ANY OTHER PROJECTS OR MODS YOU CREATE !!
 
