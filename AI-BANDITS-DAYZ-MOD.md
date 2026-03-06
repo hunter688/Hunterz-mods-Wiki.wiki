@@ -11,8 +11,6 @@ redundant features present in player simulation, that not everyone finds appeali
 
 
 ***
-**[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
-GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.
 
 **IMPORTANT NOTE:**
 Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
@@ -21,5 +19,8 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 **!!! There is one difference you should be aware of. In AI Bandits NPC Mirek does NOT exist, he was renamed to Adam !!!**
 
 ***
+### ADD-ONS   
+**[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
+GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.
 
 ### ON THE RIGHT SIDE YOU CAN SEE A MENU THAT HELPS YOU NAVIGATE THE CONTENTS. IT IS NOT YET FINISHED BUT THE MOST IMPORTANT INFO IS ALREADY THERE
