@@ -21,6 +21,9 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 ***
 ### ADD-ONS   
 **[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
-GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.
+GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.   
+
+**[KNOCK KNOCK AI BANDITS ADD-ON BY AGENT001](https://steamcommunity.com/sharedfiles/filedetails/?id=3638393043)**   
+A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json
 
 ### ON THE RIGHT SIDE YOU CAN SEE A MENU THAT HELPS YOU NAVIGATE THE CONTENTS. IT IS NOT YET FINISHED BUT THE MOST IMPORTANT INFO IS ALREADY THERE
