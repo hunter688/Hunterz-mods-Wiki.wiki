@@ -9,6 +9,11 @@ Using Infected simulation however has its drawbacks and limitations.
 On the other hand you can save a lot of server resources by bypassing 
 redundant features present in player simulation, that not everyone finds appealing or usefull.
 
+
+***
+**[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
+GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.
+
 **IMPORTANT NOTE:**
 Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
 
