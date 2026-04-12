@@ -1,6 +1,5 @@
 # WHAT THIS MOD DOES
 
-***
 SpawnerBubaku is a **server side** (does not require to be downloaded by client) **mod**. It is a spawner. Spawner is a mod that can spawn item or entity on coordinates under certain conditions defined in json configuration file. It is intended to replace DayZ default types and territory spawning system on places where it no longer works, does not work as it should or conditioned spawning is required.   
 It was originaly designed for the server **Living off the Land Namalsk | PvE** to spawn entities in places such as bunkers and underground areas either already present in maps like Namalsk, or areas created in DayZ editor. This mod is using mechanism called **trigger**.   
 
