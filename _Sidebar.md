@@ -11,5 +11,5 @@
 
 ### **[SPAWNER BUBAKU](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/SpawnerBubaku)**
 [SPAWNER BUBAKU JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/SpawnerBubaku-JSON-breakdown)   
-[STATIC BUBAKU JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/StaticBubaku-JSON-Breakdown)
+[STATIC BUBAKU JSON BREAKDOWN](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/StaticBubaku-JSON-Breakdown)   
 [SPAWNER BUBAKU DOOR ADD-ON BY BUDDY](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/Spawner-Bubaku-Doors-Add%E2%80%90on)
