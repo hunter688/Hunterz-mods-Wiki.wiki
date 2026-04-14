@@ -24,6 +24,9 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.   
 
 **[KNOCK KNOCK AI BANDITS ADD-ON BY AGENT001](https://steamcommunity.com/sharedfiles/filedetails/?id=3638393043)**   
-A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json
+A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json   
+
+*****[AI Bandits Trader by Hunterz](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
+This mod allows you to use AI Bandits as trader characters with Dr. Jones trader mod. AI Bnadits are not based on player simulation so you will not lose server FPS whats often the case when you use normal survivors based on player.
 
 ### ON THE RIGHT SIDE YOU CAN SEE A MENU THAT HELPS YOU NAVIGATE THE CONTENTS. IT IS NOT YET FINISHED BUT THE MOST IMPORTANT INFO IS ALREADY THERE
