@@ -29,7 +29,11 @@ limited visual range of the NPC, making these triggers in a distance they cannot
 Remeber to always set this to 0 after you are done debuging
 
 ***
-
+### `"cleanzerovector":`    
+**Switch**    
+Deletes all items at zero vector (coordinates 0 0 0). This switch should only be used when items spawn/drop at those coordinates (occasional bug)   
+ 
+***
 ### `"crashsitegroup":`
 **String**   
 Controls NPCs by helicrash sites. AI Bandits allows you to place either entire patrols or loners one by one to crash sites.   
