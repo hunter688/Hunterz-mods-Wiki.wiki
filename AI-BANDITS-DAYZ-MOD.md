@@ -26,10 +26,10 @@ GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them 
 **[KNOCK KNOCK AI BANDITS ADD-ON BY AGENT001](https://steamcommunity.com/sharedfiles/filedetails/?id=3638393043)**   
 A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json   
 
-**[AI Bandits Trader by Hunterz](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
-This mod allows you to use AI Bandits as trader characters with Dr. Jones trader mod. AI Bnadits are not based on player simulation so you will not lose server FPS whats often the case when you use normal survivors based on player.
+**[AI BANDITS TRADER BY HunterZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
+This mod allows you to use AI Bandits as trader characters with Dr. Jones trader mod. AI Bandits are not based on player simulation so you will not lose server FPS whats often the case when you use normal survivors based on player.
 
-**[AI Bandits is offically supported by DayZ Expansion Market](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)**   
+**[AI BANDITS IS OFFICIALLY SUPPORTED BY DayZ EXPANSION MARKET](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)**   
 Expansion team kindly added various entities to their Expansion Market (big thanks to LTM, LAVA and Salutesh for making this happen). This means from now on you can use AI Bandits as traders using default [expansion .map file method](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs). All you need to do is to change the entity class name to one of [these](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-CLASSES)   
 Example: `BanditAI_Adam.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue`
 
