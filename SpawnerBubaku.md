@@ -13,3 +13,8 @@ It was originaly designed for the server **Living off the Land Namalsk | PvE** t
 
 As mentioned above, this is a serverside mod, this means you have to set it up as such. Instead of adding it to your command line the usual way, you have to add it like this 
 ### `-servermod=@SpawnerBubaku`
+
+***
+ADD-ONS
+[SPAWNER BUBAKU DOORS by Buddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3676586330)    
+Buddy created doors with timing to give your Editor areas time to initialize. It will allow you to set a time interval before the doors actually start to open
