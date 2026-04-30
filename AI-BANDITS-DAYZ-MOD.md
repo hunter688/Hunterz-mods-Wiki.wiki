@@ -31,6 +31,10 @@ This mod allows you to use AI Bandits as trader characters with Dr. Jones trader
 
 **[AI BANDITS IS OFFICIALLY SUPPORTED BY DayZ EXPANSION MARKET](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)**   
 Expansion team kindly added various entities to their Expansion Market (big thanks to LTM, LAVA and Salutesh for making this happen). This means from now on you can use AI Bandits as traders using default [expansion .map file method](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Setting-up-Trader-Entities-and-NPCs). All you need to do is to change the entity class name to one of [these](https://github.com/hunter688/Hunterz-mods-Wiki/wiki/AI-BANDITS-CLASSES)   
-Example: `BanditAI_Adam.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue`
+Example: `BanditAI_Adam.Weapons|11833.576 140.605 12469.492|110 0 0|Jeans_Blue,TSHirt_Blue`   
+
+**[AI BANDITS TRADERPLUS ADD-ON BY HunterZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3716324594)**   
+This mod allows you to use AI Bandits as trader characters with TraderPlus mod. This was the last remaining bridge, all the trader mods out there are now covered.   
+Enjoy your AI Bandits traders.
 
 ### ON THE RIGHT SIDE YOU CAN SEE A MENU THAT HELPS YOU NAVIGATE THE CONTENTS. IT IS NOT YET FINISHED BUT THE MOST IMPORTANT INFO IS ALREADY THERE
