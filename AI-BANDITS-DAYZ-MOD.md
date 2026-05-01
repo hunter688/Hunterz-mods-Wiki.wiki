@@ -19,7 +19,7 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 **!!! There is one difference you should be aware of. In AI Bandits NPC Mirek does NOT exist, he was renamed to Adam !!!**
 
 ***
-## ADD-ONS   
+### ADD-ONS   
 **[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
 GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.   
 
