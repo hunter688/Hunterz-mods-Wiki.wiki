@@ -19,7 +19,7 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 **!!! There is one difference you should be aware of. In AI Bandits NPC Mirek does NOT exist, he was renamed to Adam !!!**
 
 ***
-### ADD-ONS   
+## ADD-ONS   
 **[AI BANDITS VOICES ADD-ON BY GOONWOLF666](https://steamcommunity.com/sharedfiles/filedetails/?id=3679500367)**   
 GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them more immersive when they take damage, vault or punch. This mod is using existing vanilla sound so no setup is needed.   
 
@@ -31,7 +31,7 @@ A mod from RikeSTT that that is pushing AI Bandits even further. Adds squad tact
 
 ***
 
-### TRADER BRIDGES AND INTEGRATIONS   
+## TRADER BRIDGES AND INTEGRATIONS   
 
 **[AI BANDITS Dr. J0nes TRADER ADD-ON BY HunterZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
 This mod allows you to use AI Bandits as trader characters with Dr. Jones trader mod. AI Bandits are not based on player simulation so you will not lose server FPS whats often the case when you use normal survivors based on player.
