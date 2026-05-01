@@ -29,6 +29,8 @@ A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed door
 **[AI BANDITS UNLEASHED ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3682348844)**   
 A mod from RikeSTT that that is pushing AI Bandits even further. Adds squad tactics, infected combat, noise awareness, building awareness, stealth gameplay, door breaching, fire discipline, morale and more, featuring 250+ config settings.   
 
+***
+
 ### TRADER BRIDGES AND INTEGRATIONS   
 
 **[AI BANDITS Dr. J0nes TRADER ADD-ON BY HunterZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
