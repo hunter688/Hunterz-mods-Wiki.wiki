@@ -26,6 +26,9 @@ GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them 
 **[KNOCK KNOCK AI BANDITS ADD-ON BY AGENT001](https://steamcommunity.com/sharedfiles/filedetails/?id=3638393043)**   
 A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json   
 
+**[AI BANDITS UNLEASHED ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3682348844)**   
+A mod from RikeSTT that that is pushing AI Bandits even further. Adds squad tactics, infected combat, noise awareness, building awareness, stealth gameplay, door breaching, fire discipline, morale and more, featuring 250+ config settings.   
+
 **[AI BANDITS Dr. J0nes TRADER ADD-ON BY HunterZ](https://steamcommunity.com/sharedfiles/filedetails/?id=3706839280)**   
 This mod allows you to use AI Bandits as trader characters with Dr. Jones trader mod. AI Bandits are not based on player simulation so you will not lose server FPS whats often the case when you use normal survivors based on player.
 
