@@ -27,7 +27,10 @@ GoonWolf666 made an add-on which adds vanilla voices to AI Bandits to make them 
 A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed doors to surprise passing by survivors in both vanilla and moded buildings configurable via json   
 
 **[AI BANDITS UNLEASHED ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3682348844)**   
-A mod from RikeSTT that is pushing AI Bandits even further. Adds squad tactics, infected combat, noise awareness, building awareness, stealth gameplay, door breaching, fire discipline, morale and more, featuring 250+ config settings.   
+A mod from RikeSTT that is pushing AI Bandits even further. Adds squad tactics, infected combat, noise awareness, building awareness, stealth gameplay, door breaching, fire discipline, morale and more, featuring 250+ config settings.    
+
+**[INFECTED AI BRIDGE ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3680755612)**   
+Well, you thought you are safe now when you kill them all? Think again. A mod by RikeSTT that turns dead AI Bandits into zombies       
 
 ***
 
