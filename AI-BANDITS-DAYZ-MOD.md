@@ -17,7 +17,7 @@ Installation and configuration of this mod requires basic knowledge of DayZ serv
 
 **This mod, due to its complexity, is NOT recommended for new server owners who never ran a DayZ server before**  
    
-**!!! [Modding Shed of Hunterz](https://discord.gg/49FvN7rRpF) is a discord to provide help with the mods, however we WILL NOT TEACH YOU BASICS of server architecture and files syntax nor provide a help with problems with apparent solutions !!!**   
+**!!! [Modding Shed of Hunterz](https://discord.gg/49FvN7rRpF) is a discord to provide help with the mods, however WE WILL NOT TEACH YOU BASICS of server architecture and files syntax nor provide a help with problems with apparent solutions !!!**   
 
 ***
 ## ADD-ONS   
