@@ -15,7 +15,8 @@ redundant features present in player simulation, that not everyone finds appeali
 **IMPORTANT NOTE:**
 Installation and configuration of this mod requires basic knowledge of DayZ server architecture and basic knowledge of JavaScript Object Notation (JSON) files as well as eXtensible Markup Language (XML) files.
 
- **This mod, due to its complexity, is NOT recommended for new server owners who never ran a DayZ server before**   
+**This mod, due to its complexity, is NOT recommended for new server owners who never ran a DayZ server before**  
+   
 **!!! There is one difference you should be aware of. In AI Bandits NPC Mirek does NOT exist, he was renamed to Adam !!!**
 **!!! [Modding Shed of Hunterz](https://discord.gg/49FvN7rRpF) is a discord to provide help with the mods, however we WILL NOT TEACH YOU BASICS of server architecture and files syntax nor provide a help with problems with apparent solutions !!!**   
 
