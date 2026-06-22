@@ -8,7 +8,7 @@ Elements inside array are separated by commas. Content of the array can hold mix
 
 **STRING** - Simple text representing structured data, for example `"name": "Petrovka_West",`
 
-**SWITCH/BOOLEAN** - Simple numeric or alphabetical switch to turn features on or off, GroupOne= on(precise group), None=false (disable), example   
+**SWITCH/BOOLEAN** - Simple numeric or alphabetical switch to turn features on or off, GroupOne=on(precise group), None=false (disable), example   
 `"crashsites": None,` 
  
 
