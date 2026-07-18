@@ -10,7 +10,7 @@ Now find AI Bandits mod made by HunterZ and press the install button and wait fo
 ![admin_inst](https://github.com/user-attachments/assets/5998ffac-058a-414e-9737-5cbe3604f488)
 
 Make sure your command line has the new mod added, the mod part of your .bat file/command prompt should look something like this   
-´"-mod=@CF;@Community-Online-Tools"´
+´´"-mod=@CF;@Community-Online-Tools"´´
 **Now you can fire up your server and let the mod create configuration json file.**   
 This files location will vary depending on your server hosting provider. 
 The most common locations are in a folder called either config, instance or profile in the root of your server.
