@@ -27,7 +27,9 @@ This method assumes that you are familiar with DayZ Editor and how to work with 
 * Now all you realy have to do, is remember the order in which the barrels are displayed in the assets browser.   
 This order is as follows **Green -> Blue -> Red -> Yellow.** It is very important to remember this order.
 * Now simply drag and drop the barrels in that order and create the route you want. When you have your route finished, simply export the file as a .map format.
-* Open the corensponding .map file in Notepad++ or VisualStudio and you will see bunch of barrels with coordinates. Now is the time to remember the barrel order, **Green -> Blue -> Red -> Yellow** and simply copy/paste all the coordinates in this order into your json. You are done, gratz.
+* Open the corensponding .map file in Notepad++ or VisualStudio and you will see bunch of barrels with coordinates. Now is the time to remember the barrel order, **Green -> Blue -> Red -> Yellow** and simply copy/paste all the coordinates in this order into your json. You are done, gratz.   
+[I recommend this simple yet very usefull add-on by ZT to help you set your route up]   
+(https://steamcommunity.com/sharedfiles/filedetails/?id=3643390418)
 
 ### DO NOT FORGET THAT VALUES IN AN ARRAY ARE SEPARATED WITH COMMA ( , ) I CANNOT STRESS THIS ENOUGH! DO NOT FORGET TO ADD COMMA AFTER EACH SET OF COORDINATES! ONLY THE VERY LAST SET OF COORDINATES IS WITHOUT THE COMMA!      
 
