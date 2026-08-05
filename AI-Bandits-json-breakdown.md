@@ -170,6 +170,8 @@ This part is for building weapon presets, it contains weapons class names as wel
 **This item** was added at the request of the playerbase to allow to spawn AI Bandits in various events, not just helicrashes. This is an invisible item that **can be added to convoy, train or other events via cfgeventgroups.xml** to turn them into being guarded by Bandit AI. They will spawn around this object and protect it. This item **can be also spawned by SpawnerBubaku using triggers**.   
    
 A new variable `"patrolobjectgroup"` was added to the Bandit AI config file, it has the possible values like hilicrashes config variable None/Random/GroupName     
-When this item is used, the patrol will go around it
+When this item is used, the patrol will go around it   
+
+***
 
 ## !!! ALWAYS USE [VALIDATOR](https://jsonlint.com/) AFTER YOU TWEAK JSON FILES !!!
