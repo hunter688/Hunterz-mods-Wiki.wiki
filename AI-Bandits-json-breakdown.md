@@ -166,5 +166,9 @@ This part is for building weapon presets, it contains weapons class names as wel
 `"attachments": ["Mag_AKM_30Rnd","AK_WoodHndgrd","AK_WoodBttstck"]` - List of attachments that can be used on the weapon
 
 ***
+### AIB_PatrolObject   
+This Item was added at the request of the player base to make it possible to spawn AI Bandits in various events, not just helicrashes. This is an invisible item that can be added to convoy, train or other events to turn them into being guarded by Bandit AI. They will spawn around this object and protect it. This item can be also spawned by SpawnerBubaku using triggers.      
+A new variable `"patrolobjectgroup"` was added to the Bandit AI config file, it has the possible values like hilicrashes config variable None/Random/<GroupName>   
+When this item is used, the patrol will go around it
 
 ## !!! ALWAYS USE [VALIDATOR](https://jsonlint.com/) AFTER YOU TWEAK JSON FILES !!!
