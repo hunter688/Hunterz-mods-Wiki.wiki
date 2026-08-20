@@ -174,4 +174,8 @@ When this item is used, the patrol will go around it
 
 ***
 
+### PLEASE NOTE THAT BANDIT AI CANNOT BE DYNAMICALLY RESPAWNED BY DEFINING A TIME INTERVAL IN JSON, THEY SPAWN EACH SERVER RESTART  
+
+***
+
 ## !!! ALWAYS USE [VALIDATOR](https://jsonlint.com/) AFTER YOU TWEAK JSON FILES !!!
