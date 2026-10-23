@@ -28,13 +28,13 @@ This Object contains all the stuff
 ***
 ### `"workingstarttime":`
 Hour when the doors should start accepting cards/keys   
-Value from 0 up to 24   
+Value from 0 up to 23   
 ### `"workingendtime":  ` 
 Hour when the doors should stop accepting cards/keys   
-Value from 0 up to 24   
+Value from 0 up to 23   
 
 **These two values basically represents the time of the day when the doors should actually work (be openable).
-For entire day insert start at 0 and end at 24**
+For entire day insert start at 0 and end at 23 (NOT 24 LIKE GERMANS THINK)**
 ***
 ### `"BubakuDoorsTimer":`   
 Time period between using the card/key and the doors actually start to open   
