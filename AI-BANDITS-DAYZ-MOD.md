@@ -31,7 +31,7 @@ A mod from agent001 that triggers spawn of AI Bandit in rooms behind closed door
 A mod from PandaStudios that overhauls AI Bandits' target detection with human peripheral vision cones, optic-gated spotting distances, outfit-wide camouflage scoring, foliage concealment, and gradual target acquisition. Built specifically for AI Bandits      
 
 **[AI BANDITS UNLEASHED ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3682348844)**   
-** !CURRENTLY NOT MAINTAINED AS THE AUTHOR IS AWAY FROM DAYZ FOR THE TIME BEING. INCOMPATIBLE WITH DAYZ 1.30! **   
+**!CURRENTLY NOT MAINTAINED AS THE AUTHOR IS AWAY FROM DAYZ FOR THE TIME BEING. INCOMPATIBLE WITH DAYZ 1.30!**   
 A mod from RikeSTT that is pushing AI Bandits even further. Adds squad tactics, infected combat, noise awareness, building awareness, stealth gameplay, door breaching, fire discipline, morale and more, featuring 250+ config settings.   
 
 **[INFECTED AI BRIDGE ADD-ON BY RikeSTT](https://steamcommunity.com/sharedfiles/filedetails/?id=3680755612)**   
