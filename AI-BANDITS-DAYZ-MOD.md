@@ -37,8 +37,8 @@ A mod from RikeSTT that is pushing AI Bandits even further. Adds squad tactics, 
 Well, you thought you are safe now when you kill them all? Think again. A mod by RikeSTT that turns dead AI Bandits into zombies   
 
 **NOTE:**   
-**! MODS BY RikeSTT ARE CURRENTLY NOT MAINTAINED !**     
-**! WE DON'T HAVE ANY OTHER INFO EXCEPT THAT THE AUTHOR IS AWAY FROM DAYZ FOR THE TIME BEING !**   
+**MODS BY RikeSTT ARE CURRENTLY NOT MAINTAINED**     
+**WE DON'T HAVE ANY OTHER INFO EXCEPT THAT THE AUTHOR IS AWAY FROM DAYZ FOR THE TIME BEING**   
 **! HIS MODS ARE VERY LIKELY INCOMPATIBLE WITH DAYZ 1.30 !**    
 
 ***
